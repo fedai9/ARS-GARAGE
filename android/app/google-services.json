@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701832915884",
+    "project_id": "ars-garage",
+    "storage_bucket": "ars-garage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701832915884:android:caeca91dcb5c02adbbe809",
+        "android_client_info": {
+          "package_name": "com.arsgarage.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAunrSYjXkYeJxy3cVEdpQGKcMl___W-FY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
