@@ -27,5 +27,5 @@ Ars Garage, kaporta ve boya servisleri için geliştirilmiş, müşteri ve servi
 | <img src="assets/images/giris_ornek.png" width="200" /> | <img src="assets/images/servis_ornek.png" width="200" /> | <img src="assets/images/musteri_ornek.png" width="200" /> |
 
 ---
-**Geliştirici:** [Emre Arslan]
-**Numara:** [24380101056]
+**Geliştirici:** Emre Arslan
+**Numara:** 24380101056
